@@ -1,0 +1,19 @@
+{"received": 0, "kind": "session", "source": "desk", "data": {"id": "class-a", "terminal": "old", "audio": true, "video": true, "download": true}}
+{"received": 0, "kind": "session", "source": "desk", "data": {"id": "class-a", "terminal": "wide", "audio": true, "video": true, "download": true}}
+{"received": 3, "kind": "session", "source": "desk", "data": {"id": "support-x", "terminal": "wide", "type": "support", "audio": true}}
+{"received": 5, "kind": "link", "source": "pathA", "data": {"rate": 12, "at": 5}}
+{"received": 9, "kind": "keyframe", "source": "edge", "data": {"id": "kf1", "session": "class-a", "codec": "V1", "at": 8, "expires": 16}}
+{"received": 12, "kind": "play", "source": "old", "data": {"session": "class-a", "path": "pathA", "audio": [8, 12], "video": [8, 11]}}
+{"received": 14, "kind": "link", "source": "pathA", "data": {"rate": 4, "at": 13}}
+{"received": 15, "kind": "accepted", "source": "pathB", "data": {"session": "class-a", "terminal": "wide", "codec": "V2"}}
+{"received": 17, "kind": "play", "source": "wide", "data": {"session": "class-a", "path": "pathB", "audio": [14, 17], "video": [8, 11]}}
+{"received": 19, "kind": "keyframe", "source": "edge", "data": {"id": "kf2", "session": "class-a", "codec": "V2", "at": 18, "expires": 24}}
+{"received": 21, "kind": "pause", "source": "old", "data": {"session": "class-a"}}
+{"received": 23, "kind": "play", "source": "wide", "data": {"session": "class-a", "path": "pathB", "audio": [19, 23], "video": [18, 21], "keyframe": "kf2"}}
+{"received": 25, "kind": "cache", "source": "edge", "data": {"id": "handout1", "session": "class-a", "range": [8, 20], "offline_ok": true}}
+{"received": 29, "kind": "link", "source": "pathA", "data": {"rate": 10, "at": 28}}
+{"received": 30, "kind": "played_late", "source": "old", "data": {"session": "class-a", "path": "pathA", "audio": [12, 13], "video": [10, 11]}}
+{"received": 40, "kind": "resume", "source": "old", "data": {"session": "class-a", "path": "pathA", "codecs": ["V1", "A"]}}
+{"received": 42, "kind": "keyframe", "source": "edge", "data": {"id": "kf3", "session": "class-a", "codec": "V1", "at": 41, "expires": 50}}
+{"received": 44, "kind": "claim", "source": "old", "data": {"id": "handout1", "session": "class-a"}}
+{"received": 49, "kind": "play", "source": "old", "data": {"session": "class-a", "path": "pathA", "audio": [43, 48], "video": [42, 47], "keyframe": "kf3"}}

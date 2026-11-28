@@ -1,0 +1,30 @@
+{
+  "uplink_slots": 12,
+  "reserve_support": 3,
+  "formats": {
+    "hi": {
+      "cost": 6,
+      "codec": "V2"
+    },
+    "lo": {
+      "cost": 3,
+      "codec": "V1"
+    },
+    "audio": {
+      "cost": 2,
+      "codec": "A"
+    }
+  },
+  "devices": {
+    "old": [
+      "V1",
+      "A"
+    ],
+    "wide": [
+      "V1",
+      "V2",
+      "A"
+    ]
+  },
+  "max_av_skew_s": 2
+}
